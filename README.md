@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sky.svg">
-  <img src="./assets/sky.svg" alt="Pixel-art sunset over a city with the words hey, i'm mush" width="830">
-</picture>
+<img src="./assets/desk-cat.gif" alt="hey, i'm mush. An orange tabby walks across the desk while I type and sip coffee at sunset." width="830">
 
 <br>
 
