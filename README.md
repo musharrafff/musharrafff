@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/desk-cat.gif" alt="hey, i'm mush. An orange tabby walks across the desk while I type and sip coffee at sunset." width="830">
+<img src="./assets/mush.gif" alt="hey, i'm mush. An orange tabby pads across the desk and turns around while I type." width="830">
 
 <br>
 
