@@ -7,7 +7,7 @@
 
 <br>
 
-<p><b>marketer who builds things</b> · AI workflows · automation · useful little tools</p>
+<p><b>marketer building with AI</b> | AI workflows, automation, & useful little tools</p>
 
 <a href="https://mohammadmusharraf.com">website</a> ·
 <a href="https://x.com/musharrafff">X</a> ·
