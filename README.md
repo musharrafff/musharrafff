@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sky.gif">
-  <img src="./assets/sky.gif" alt="Pixel-art sunset over a city with the words hey, i'm mush" width="830">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sky.svg">
+  <img src="./assets/sky.svg" alt="Pixel-art sunset over a city with the words hey, i'm mush" width="830">
 </picture>
 
 <br>
