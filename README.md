@@ -18,11 +18,13 @@
 | --- | --- |
 | [humanizer v2](https://github.com/musharrafff/humanizer_v2) | Makes AI-assisted writing sound like a person wrote it. |
 | [Figma banner generator](https://github.com/musharrafff/figma-banner-generator) | Turns one template and a CSV into a batch of ready-to-export banners. |
+| [Context engine](https://github.com/musharrafff/context-kit) | Helps every employee's agents use a single source of truth and have context of every team's latest work
 
 <div align="center">
 
 <a href="https://github.com/musharrafff/humanizer_v2"><img src="./assets/humanizer.svg" width="400" alt="Humanizer v2 project preview"></a>
 <a href="https://github.com/musharrafff/figma-banner-generator"><img src="./assets/banner-generator.svg" width="400" alt="Figma banner generator project preview"></a>
+<a href="https://github.com/musharrafff/context-kit"><img src="./assets/context-kit.svg" width="400" alt="Context kit preview"></a>
 
 <br><br>
 
